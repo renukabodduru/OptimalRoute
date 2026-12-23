@@ -1,0 +1,27 @@
+# Local virtual environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local SQLite database
+*.db
+*.sqlite
+*.sqlite3
+
+# Frontend assets (deployed separately)
+frontend/
+
+# Tests and local Windows batch scripts
+tests/
+*.bat
+README.md
+
+# Git and IDE metadata
+.git/
+.vscode/
+.idea/
+.env
+.env.*

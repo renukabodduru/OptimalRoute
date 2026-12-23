@@ -41,6 +41,18 @@ app.include_router(analytics.router)
 app.include_router(forecast.router)
 
 
+@app.get("/", tags=["Health"])
+def root():
+    return {
+        "status": "ok",
+        "service": "RouteOpt AI",
+        "version": "1.0.0",
+        "health": "/health",
+        "docs": "/docs",
+    }
+
+
+@app.get("/health", tags=["Health"])
 @app.get("/api/health", tags=["Health"])
 def health_check():
     return {
