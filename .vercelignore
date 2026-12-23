@@ -11,8 +11,10 @@ __pycache__/
 *.sqlite
 *.sqlite3
 
-# Frontend assets (deployed separately)
-frontend/
+# Frontend build outputs and local node_modules (rebuilt during Vercel build)
+frontend/node_modules/
+frontend/dist/
+frontend/.venv/
 
 # Tests and local Windows batch scripts
 tests/
